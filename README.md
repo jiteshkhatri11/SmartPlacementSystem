@@ -2,7 +2,7 @@
 
 A **Java-based Smart Placement Management System** that connects students, companies, and administrators through a streamlined platform for managing job opportunities, applications, and recruitment.
 
----
+----
 
 ## 📌 Overview
 
