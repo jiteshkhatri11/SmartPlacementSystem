@@ -304,6 +304,5 @@ New features, UI improvements, security enhancements, and documentation will be 
 
 ---
 
-### ⭐ SmartPlacementSystem
-
+### ⭐ SmartPlacementSystemm
 > **Connecting students with opportunities and companies with talent.**
